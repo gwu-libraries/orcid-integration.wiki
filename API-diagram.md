@@ -1,0 +1,1 @@
+![Diagram of ORCID API integration, showing app's routes with MS Azure and ORCID sandbox](https://github.com/gwu-libraries/orcid-integration/blob/main/documentation/orcid-integration.png)
